@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-ai
+openai
+httpx
+python-multipart
+PyPDF2
+chromadb
